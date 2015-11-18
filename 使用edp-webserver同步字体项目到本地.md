@@ -17,11 +17,12 @@
 },
 ```
 
-如果使用edpx-mobile开发，则可以支持字体同步livereload，配置`edp-watch-config.js`，增加监控类型：
+如果使用`edpx-mobile`开发，则可以支持字体同步livereload，配置`edp-watch-config.js`，增加监控类型：
 
 ```javascript
 var commonFilters = {
     staticFiles: '*.(tpl|html|js|coffee|less|styl|css|xml)',
-    mediaFiles: '*.(gif|jpg|jpeg|png|swf|fla|mp3|ttf|woff|woff2)' // 增加ttf和woff监控
+    mediaFiles: '*.(gif|jpg|jpeg|png|swf|fla|mp3|ttf|woff|woff2)' 
+    // 增加ttf和woff监控
 };
 ```
